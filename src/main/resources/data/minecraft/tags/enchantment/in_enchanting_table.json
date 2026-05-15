@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "teleport_rod:random_teleport",
+    "teleport_rod:player_teleport",
+    "teleport_rod:vengeance_teleport"
+  ]
+}

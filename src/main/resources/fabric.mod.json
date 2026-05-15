@@ -1,0 +1,41 @@
+{
+	"schemaVersion": 1,
+	"id": "teleport-rod",
+	"version": "1.0.0",
+	"name": "Teleport Rod",
+	"description": "为钓鱼竿添加传送附魔",
+	"authors": [
+		"Monkey"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/teleport-rod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.monkey.teleport.rod.TeleportRod"
+		],
+		"client": [
+			"com.monkey.teleport.rod.TeleportRodClient"
+		]
+	},
+	"mixins": [
+		"teleport-rod.mixins.json",
+		{
+			"config": "teleport-rod.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.2",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}

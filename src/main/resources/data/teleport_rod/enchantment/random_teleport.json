@@ -1,0 +1,24 @@
+{
+  "description": {
+    "translate": "enchantment.teleport_rod.random_teleport"
+  },
+  "category": "vanishable",
+  "enchantable_in_enchanting_table": true,
+  "supported_items": "minecraft:fishing_rod",
+  "primary_items": "minecraft:fishing_rod",
+  "weight": 2,
+  "max_level": 1,
+  "min_cost": {
+    "base": 2,
+    "per_level_above_first": 0
+  },
+  "max_cost": {
+    "base": 45,
+    "per_level_above_first": 0
+  },
+  "anvil_cost": 2,
+  "slots": ["mainhand", "offhand"],
+  "discoverable": true,
+  "treasure": false,
+  "curse": false
+}
